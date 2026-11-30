@@ -1,13 +1,19 @@
 <h1 align="center">Hello 👋, I'm David Slavik</h1>
-<h3 align="center">Software developer from Croatia</h3>
+<h3 align="center">AI Engineer & Researcher from Croatia: Document AI, RAG & LLM systems</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=slavikdavid&label=Profile%20views&color=0e75b6&style=flat" alt="slavikdavid" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=slavikdavid" alt="slavikdavid" /></a> </p>
 
-- 🔭 I’m currently working as Junior Researcher at Faculty of Organization and Informatics in Varaždin
+- 🔭 I’m currently working as a Junior Researcher at the AI Lab of the Faculty of Organization and Informatics in Varaždin, building self-hosted Document AI pipelines (VLM-based OCR, few-shot classification, LLM extraction)
 
-- 👨‍💻 All of my projects are available at <a href="https://www.slavikdavid.com" target="_blank">www.slavikdavid.com</a>
+- 💼 Previously: AI Researcher & Developer (remote contract) working on production ML systems for Document AI
+
+- 📝 Publications: 2 peer-reviewed papers at CECIIS 2026, including *A Hybrid Document Reading, Few-Shot Classification, and LLM Extraction Pipeline for Accounting Document Processing*
+
+- 🧠 Master's thesis project: [bytesophos](https://github.com/slavikdavid/bytesophos), a RAG-based coding assistant
+
+- 👨‍💻 More about me at <a href="https://www.slavikdavid.com" target="_blank">www.slavikdavid.com</a>
 
 - 📄 Find my CV <a href="https://www.slavikdavid.com/docs/CV.pdf" target="_blank">www.slavikdavid.com/docs/CV.pdf</a>
 
